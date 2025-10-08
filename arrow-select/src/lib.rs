@@ -28,6 +28,7 @@ pub mod coalesce;
 pub mod concat;
 pub mod dictionary;
 pub mod filter;
+pub mod index;
 pub mod interleave;
 pub mod nullif;
 pub mod take;
